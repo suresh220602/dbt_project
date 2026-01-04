@@ -1,0 +1,35 @@
+version: 2
+models:
+  - name: bronze_customer #  Must match the filename of a model -- including case sensitivity.
+    config:
+      materialized: view
+
+  - name: bronze_date
+    config:
+      materialized: view
+
+  - name: bronze_product
+    columns:
+      - name: product_sk
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_sales
+    columns:
+      - name: sales_id
+        data_tests:
+          - unique
+          - not_null
+      - name: gross_amount
+        data_tests:
+          - non_negative_gross
+
+
+  - name: bronze_store
+    columns:
+      - name: country
+        data_tests:
+          - accepted_values:
+              arguments: # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property.
+                values: ['USA', 'Canada', 'Mexico']

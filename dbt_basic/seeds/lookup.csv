@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,status,lifetime_value
+1,John,Doe,john.doe@example.com,555-0101,Seattle,WA,2021-03-15,active,1250.50
+2,Jane,Smith,jane.smith@example.com,555-0102,Portland,OR,2020-11-02,active,980.00
+3,Alice,Johnson,alice.johnson@example.com,555-0103,San Francisco,CA,2022-01-20,active,432.75
+4,Bob,Brown,bob.brown@example.com,555-0104,Denver,CO,2019-06-10,inactive,0.00
+5,Carol,Lee,carol.lee@example.com,555-0105,Austin,TX,2023-07-01,active,210.40
+6,David,Wong,david.wong@example.com,555-0106,New York,NY,2018-09-30,inactive,50.00
+7,Eva,Martinez,eva.martinez@example.com,555-0107,Miami,FL,2022-05-12,active,670.20
+8,Frank,Nguyen,frank.nguyen@example.com,555-0108,Chicago,IL,2020-02-18,active,300.00
+9,Grace,Kim,grace.kim@example.com,555-0109,Boston,MA,2021-12-05,active,145.99
+10,Hector,Garcia,hector.garcia@example.com,555-0110,Los Angeles,CA,2017-04-22,inactive,0.00

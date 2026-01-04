@@ -1,0 +1,20 @@
+dbt_basic:
+  outputs:
+    dev:
+      catalog: dbt_learn
+      host: dbc-6df4f4bf-468a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/6226b99b667426db
+      schema: source
+      threads: 1
+      token: 
+      type: databricks
+
+    prod:
+      catalog: dbt_learn_prod
+      host: dbc-6df4f4bf-468a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/6226b99b667426db
+      schema: source
+      threads: 1
+      token: 
+      type: databricks
+  target: dev
